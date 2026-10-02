@@ -1,0 +1,2 @@
+# ronaldo
+kali linux
